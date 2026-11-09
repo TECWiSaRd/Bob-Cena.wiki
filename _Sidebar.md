@@ -26,5 +26,6 @@
 - [24 Sleep mode and going to a room](24-Sleep-and-go-to-room)
 - [25 The Bob app (Mac and Android)](25-The-bob-app)
 - [26 Face recognition](26-Face-recognition)
+- [27 Driving Bob with a micro:bit](27-Micro-bit)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)

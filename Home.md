@@ -42,6 +42,7 @@ This wiki has one page for each part of Bob. Each manual is written so you can r
 | 24 | [Sleep mode and going to a room](24-Sleep-and-go-to-room) | rest at night; `/goto kitchen` |
 | 25 | [The Bob app](25-The-bob-app) | the Mac and Android app: pairing, security |
 | 26 | [Face recognition](26-Face-recognition) | let Bob learn who is who, only for people who agree |
+| 27 | [micro:bit remote](27-Micro-bit) | drive Bob by tilting a micro:bit |
 
 Two more guides live in the main project folder:
 - [TRAINING_HEY_BOB.md](https://github.com/TECWiSaRd/Bob-Cena/blob/main/TRAINING_HEY_BOB.md): training a better "Hey Bob" wake word.
