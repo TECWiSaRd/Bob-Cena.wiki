@@ -27,5 +27,6 @@
 - [25 The Bob app (Mac and Android)](25-The-bob-app)
 - [26 Face recognition](26-Face-recognition)
 - [27 Driving Bob with a micro:bit](27-Micro-bit)
+- [28 Seeing colours](28-Colors)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)
