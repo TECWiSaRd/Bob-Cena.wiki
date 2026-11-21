@@ -45,6 +45,7 @@ This wiki has one page for each part of Bob. Each manual is written so you can r
 | 27 | [micro:bit remote](27-Micro-bit) | drive Bob by tilting a micro:bit |
 | 28 | [Seeing colours](28-Colors) | which colours the camera sees, and where |
 | 29 | [Mecanum wheels](29-Mecanum-wheels) | sliding sideways with four mecanum wheels |
+| 30 | [Dancing](30-Dancing) | a little dance that keeps him roughly in one spot |
 
 Two more guides live in the main project folder:
 - [TRAINING_HEY_BOB.md](https://github.com/TECWiSaRd/Bob-Cena/blob/main/TRAINING_HEY_BOB.md): training a better "Hey Bob" wake word.

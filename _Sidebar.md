@@ -29,5 +29,6 @@
 - [27 Driving Bob with a micro:bit](27-Micro-bit)
 - [28 Seeing colours](28-Colors)
 - [29 Mecanum wheels (sliding sideways)](29-Mecanum-wheels)
+- [30 Dancing](30-Dancing)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)
