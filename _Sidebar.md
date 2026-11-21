@@ -28,5 +28,6 @@
 - [26 Face recognition](26-Face-recognition)
 - [27 Driving Bob with a micro:bit](27-Micro-bit)
 - [28 Seeing colours](28-Colors)
+- [29 Mecanum wheels (sliding sideways)](29-Mecanum-wheels)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)
