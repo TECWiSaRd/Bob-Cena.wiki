@@ -46,6 +46,7 @@ This wiki has one page for each part of Bob. Each manual is written so you can r
 | 28 | [Seeing colours](28-Colors) | which colours the camera sees, and where |
 | 29 | [Mecanum wheels](29-Mecanum-wheels) | sliding sideways with four mecanum wheels |
 | 30 | [Dancing](30-Dancing) | a little dance that keeps him roughly in one spot |
+| 31 | [Bluetooth control](31-Bluetooth-control) | controlling Bob without Wi-Fi (stage 1: Bob's side and a check tool) |
 
 Two more guides live in the main project folder:
 - [TRAINING_HEY_BOB.md](https://github.com/TECWiSaRd/Bob-Cena/blob/main/TRAINING_HEY_BOB.md): training a better "Hey Bob" wake word.

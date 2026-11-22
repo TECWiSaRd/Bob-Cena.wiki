@@ -30,5 +30,6 @@
 - [28 Seeing colours](28-Colors)
 - [29 Mecanum wheels (sliding sideways)](29-Mecanum-wheels)
 - [30 Dancing](30-Dancing)
+- [31 Controlling Bob over Bluetooth](31-Bluetooth-control)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)
