@@ -47,6 +47,8 @@ This wiki has one page for each part of Bob. Each manual is written so you can r
 | 29 | [Mecanum wheels](29-Mecanum-wheels) | sliding sideways with four mecanum wheels |
 | 30 | [Dancing](30-Dancing) | a little dance that keeps him roughly in one spot |
 | 31 | [Bluetooth control](31-Bluetooth-control) | driving Bob from the app without Wi-Fi |
+| 32 | [Profiles](32-Profiles) | what each person may do: commands, speed, Claude, their own API key |
+| 33 | [The secret vault](33-Secrets-vault) | keys and passwords encrypted and sealed to the Pi, with a recovery code |
 
 Two more guides live in the main project folder:
 - [TRAINING_HEY_BOB.md](https://github.com/TECWiSaRd/Bob-Cena/blob/main/TRAINING_HEY_BOB.md): training a better "Hey Bob" wake word.

@@ -31,5 +31,7 @@
 - [29 Mecanum wheels (sliding sideways)](29-Mecanum-wheels)
 - [30 Dancing](30-Dancing)
 - [31 Controlling Bob over Bluetooth](31-Bluetooth-control)
+- [32 Profiles (what each person may do)](32-Profiles)
+- [33 The secret vault (keeping keys and passwords safe)](33-Secrets-vault)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)
