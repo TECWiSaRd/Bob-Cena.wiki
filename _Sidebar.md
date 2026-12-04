@@ -33,5 +33,6 @@
 - [31 Controlling Bob over Bluetooth](31-Bluetooth-control)
 - [32 Profiles (what each person may do)](32-Profiles)
 - [33 The secret vault (keeping keys and passwords safe)](33-Secrets-vault)
+- [34 A shared tablet (one dashboard, everyone's profile)](34-Shared-tablet)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)

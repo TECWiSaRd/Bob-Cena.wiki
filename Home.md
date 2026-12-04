@@ -49,6 +49,7 @@ This wiki has one page for each part of Bob. Each manual is written so you can r
 | 31 | [Bluetooth control](31-Bluetooth-control) | driving Bob from the app without Wi-Fi |
 | 32 | [Profiles](32-Profiles) | what each person may do: commands, speed, Claude, their own API key |
 | 33 | [The secret vault](33-Secrets-vault) | keys and passwords encrypted and sealed to the Pi, with a recovery code |
+| 34 | [A shared tablet](34-Shared-tablet) | one dashboard for everyone: a lock screen, and each person switches in with their PIN |
 
 Two more guides live in the main project folder:
 - [TRAINING_HEY_BOB.md](https://github.com/TECWiSaRd/Bob-Cena/blob/main/TRAINING_HEY_BOB.md): training a better "Hey Bob" wake word.
