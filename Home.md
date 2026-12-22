@@ -51,6 +51,7 @@ This wiki has one page for each part of Bob. Each manual is written so you can r
 | 33 | [The secret vault](33-Secrets-vault) | keys and passwords encrypted and sealed to the Pi, with a recovery code |
 | 34 | [A shared tablet](34-Shared-tablet) | one dashboard for everyone: a lock screen, and each person switches in with their PIN |
 | 35 | [Checking the wheels, and recording a drive](35-Wiring-check-and-drive-recorder) | after rewiring: which pins, and one wheel at a time; and keeping pictures with the steering for a self-driving model |
+| 36 | [Routines, and the activity history](36-Routines-and-history) | things Bob does at set times; and a searchable record of who changed what |
 
 Two more guides live in the main project folder:
 - [TRAINING_HEY_BOB.md](https://github.com/TECWiSaRd/Bob-Cena/blob/main/TRAINING_HEY_BOB.md): training a better "Hey Bob" wake word.

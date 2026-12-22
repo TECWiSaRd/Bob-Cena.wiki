@@ -35,5 +35,6 @@
 - [33 The secret vault (keeping keys and passwords safe)](33-Secrets-vault)
 - [34 A shared tablet (one dashboard, everyone's profile)](34-Shared-tablet)
 - [35 Checking the wheels, and recording a drive](35-Wiring-check-and-drive-recorder)
+- [36 Routines, and the activity history](36-Routines-and-history)
 
 [Source on GitHub](https://github.com/TECWiSaRd/Bob-Cena)
